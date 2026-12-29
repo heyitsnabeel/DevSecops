@@ -1,5 +1,5 @@
 # This code is from google
-# Flask Apps
+# Flask App
 from flask import Flask, render_template
 app = Flask(__name__)
 
